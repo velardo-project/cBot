@@ -3,7 +3,7 @@ Terminal chatbot written in C for running inference on models available through 
 
 <img width="1124" height="864" alt="cBot-screenshot" src="https://github.com/user-attachments/assets/ab1414de-6484-4249-94cc-a06310aaf8a5" />
 
-<img width="925" height="1032" alt="cBot-screenshot2" src="https://github.com/user-attachments/assets/db0c0486-60a0-4049-85c7-65457fd821ec" />
+<img width="914" height="1020" alt="cBot-screenshot2" src="https://github.com/user-attachments/assets/4c28aa53-709a-4afb-81b4-ad304d253d4d" />
 
 cBot is a single-file streaming terminal chatbot in C for the [OpenRouter](https://openrouter.ai/) Chat Completions API, with built-in web search, academic paper scoping, a custom raw-mode line editor, and conversation persistence.
 
