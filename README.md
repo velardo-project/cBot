@@ -150,5 +150,3 @@ Built and iterated with assistance from Claude (Opus 5.5 / 5.6) via Claude.ai, t
 [MIT](LICENSE)
 
 The MIT license applies to this repository's source code only; usage of the OpenRouter API and any models accessed through it is subject to OpenRouter's and the respective providers' terms.
-
- any models accessed through it is subject to OpenRouter's and the respective providers' terms.
