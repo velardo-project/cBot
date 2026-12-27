@@ -1,5 +1,5 @@
 # cBot
-Terminal chatbot written in C for running inference on models available through OpenRouter using your API key.
+Terminal chatbot written in C for running inference on models available through OpenRouter using OpenRouter API key.
 
 <img width="1124" height="864" alt="cBot-screenshot" src="https://github.com/user-attachments/assets/ab1414de-6484-4249-94cc-a06310aaf8a5" />
 
