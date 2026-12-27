@@ -143,10 +143,5 @@ You can also pass a model ID on startup:
 - `Ctrl+W`, `Ctrl+U`, `Ctrl+K` — delete previous word / to start / to end
 - `Ctrl+L` — redraw screen
 
-## Acknowledgments
-Built and iterated with assistance from Claude (Opus 5.5 / 5.6) via Claude.ai, then compiled, reviewed, and tested locally.
-
-## License
-[MIT](LICENSE)
-
-The MIT license applies to this repository's source code only; usage of the OpenRouter API and any models accessed through it is subject to OpenRouter's and the respective providers' terms.
+## Use of AI Declaration
+This software was developed with significant assistance from Anthropic Opus 5.5, with the human developer leading the architecture, ideas, and testing.
