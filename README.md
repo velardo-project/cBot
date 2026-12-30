@@ -7,6 +7,8 @@ Terminal-based chatbot written in C for LLMs available through OpenRouter using 
 
 cBot is a single-file streaming terminal chatbot in C for the [OpenRouter](https://openrouter.ai/) Chat Completions API, with built-in web search, academic paper scoping, a custom raw-mode line editor, and conversation persistence.
 
+The compiled C binary starts istantaneously and uses next to no RAM.
+
 Its only external dependencies are **libcurl** and **libcjson** (no readline required).
 
 ## Features
