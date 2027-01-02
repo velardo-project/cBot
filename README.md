@@ -148,4 +148,4 @@ You can also pass a model ID on startup:
 - `Ctrl+L` — redraw screen
 
 ## Use of AI Declaration
-This software was developed with significant assistance from Anthropic Opus 5.5, with the author leading the architecture, ideas, and testing.
+This software was developed with significant assistance from Anthropic Claude-Opus-5.5, with the author leading the architecture, ideas, and testing.
